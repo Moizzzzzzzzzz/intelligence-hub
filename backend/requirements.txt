@@ -1,0 +1,36 @@
+# === Core Web Framework ===
+fastapi
+uvicorn[standard]
+python-multipart
+
+# === LLM & AI Stack ===
+langchain
+langchain-groq
+langgraph
+langsmith
+
+# === Data Processing ===
+pandas
+numpy
+pypdf2
+
+# === Visualization ===
+matplotlib
+seaborn
+plotly
+# === PDF Generation ===
+reportlab
+Pillow
+
+# === Scheduling ===
+apscheduler
+
+# === Validation & Utils ===
+pydantic
+pydantic-settings
+python-dotenv
+jinja2
+
+# === Testing (optional but recommended) ===
+pytestpip 
+httpx
